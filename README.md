@@ -3,8 +3,8 @@
 A Java/Maven application for managing student records, including student details, enrollment, and academic tracking.
 
 ## Features
-- Add and manage student records
-- View student details
+- Create, search, and delete student records
+- Track student grades and GPA
 
 ## Getting Started
 1. Clone the repository
